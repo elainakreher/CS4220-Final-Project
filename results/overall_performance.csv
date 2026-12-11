@@ -1,0 +1,6 @@
+method,precision_at_5,ndcg_at_5
+Semantic,0.72,0.6274153962179916
+Hybrid Semantic-heavy,0.7,0.6263678726861313
+Hybrid Balanced,0.72,0.6230181376848238
+Hybrid BM25-heavy,0.7,0.6149993984491282
+BM25,0.54,0.38583178727572276

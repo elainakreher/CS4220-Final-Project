@@ -1,0 +1,21 @@
+category,method,precision_at_5,ndcg_at_5
+Caffeine Administration,BM25,0.3,0.10044348897785527
+Caffeine Administration,Hybrid BM25-heavy,0.3,0.2816523459161959
+Caffeine Administration,Hybrid Balanced,0.3,0.26953405312816175
+Caffeine Administration,Hybrid Semantic-heavy,0.3,0.34191807698195187
+Caffeine Administration,Semantic,0.2,0.15808192301804816
+Cognitive Performance,BM25,0.7333333333333334,0.49188131283283676
+Cognitive Performance,Hybrid BM25-heavy,1.0,0.7898853852282747
+Cognitive Performance,Hybrid Balanced,1.0,0.7915630411802855
+Cognitive Performance,Hybrid Semantic-heavy,1.0,0.8526712067138588
+Cognitive Performance,Semantic,1.0,0.8166838938644414
+Interactions & Individual Differences,BM25,0.6,0.8144249309501339
+Interactions & Individual Differences,Hybrid BM25-heavy,0.6,0.8065876800187668
+Interactions & Individual Differences,Hybrid Balanced,0.6,0.8065876800187668
+Interactions & Individual Differences,Hybrid Semantic-heavy,0.6,0.7500609791398307
+Interactions & Individual Differences,Semantic,0.8,0.9286712450884909
+"Sleep, Tolerance & Withdrawal",BM25,0.4666666666666666,0.18431236480091293
+"Sleep, Tolerance & Withdrawal",Hybrid BM25-heavy,0.7333333333333334,0.5346192589788441
+"Sleep, Tolerance & Withdrawal",Hybrid Balanced,0.7999999999999999,0.5677495956711746
+"Sleep, Tolerance & Withdrawal",Hybrid Semantic-heavy,0.7333333333333334,0.5072356648253904
+"Sleep, Tolerance & Withdrawal",Semantic,0.7333333333333334,0.5501986481245047

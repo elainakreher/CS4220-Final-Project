@@ -1,0 +1,6 @@
+method,irrelevant_top5_results,error_rate
+BM25,23,0.46
+Semantic,14,0.28
+Hybrid Balanced,14,0.28
+Hybrid BM25-heavy,15,0.3
+Hybrid Semantic-heavy,15,0.3
